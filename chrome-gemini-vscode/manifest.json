@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini VS Code Reader",
+  "version": "1.0.0",
+  "description": "Ambil kode aktif, tab terbuka, dan struktur folder proyek dari VS Code langsung ke chat Gemini.",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:54321/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}

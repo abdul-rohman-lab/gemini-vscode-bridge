@@ -1,0 +1,17 @@
+{
+  "name": "vscode-gemini-bridge",
+  "displayName": "VS Code Gemini Bridge",
+  "description": "Local HTTP bridge to share active files, open tabs, and workspace structure with Gemini Web.",
+  "publisher": "local",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js"
+}
